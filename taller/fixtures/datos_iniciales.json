@@ -1,0 +1,259 @@
+[
+{
+  "model": "auth.group",
+  "pk": 1,
+  "fields": {
+    "name": "Tecnico",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.group",
+  "pk": 2,
+  "fields": {
+    "name": "Cliente",
+    "permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 1,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$6aXbJNcjbh8gAhHqlI5eGv$mIXH1E4UsD8ibAMiuF7+57ugiVU0DtoOcH/BgAnVd4Q=",
+    "last_login": null,
+    "is_superuser": true,
+    "username": "admin",
+    "first_name": "",
+    "last_name": "",
+    "email": "admin@rutasur.cl",
+    "is_staff": true,
+    "is_active": true,
+    "date_joined": "2026-12-15T15:15:18.297Z",
+    "groups": [],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 2,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$fV5sIcuwymKZlKl9MNdhoh$XW0xPgyHiWDMVJYsO/pWxZyQlJzP8HrDTNNqvJ2Vq2M=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "tecnico",
+    "first_name": "",
+    "last_name": "",
+    "email": "tecnico@rutasur.cl",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-15T15:15:18.432Z",
+    "groups": [
+      [
+        "Tecnico"
+      ]
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "auth.user",
+  "pk": 3,
+  "fields": {
+    "password": "pbkdf2_sha256$1000000$F9cJt4Urx941Z38McD9tMc$MyB3VXKXRiwORsnwzD3MTIOK4XGQPIJowN1bXOnrXsc=",
+    "last_login": null,
+    "is_superuser": false,
+    "username": "cliente",
+    "first_name": "",
+    "last_name": "",
+    "email": "cliente@rutasur.cl",
+    "is_staff": false,
+    "is_active": true,
+    "date_joined": "2026-12-15T15:15:18.572Z",
+    "groups": [
+      [
+        "Cliente"
+      ]
+    ],
+    "user_permissions": []
+  }
+},
+{
+  "model": "taller.cliente",
+  "pk": 1,
+  "fields": {
+    "rut": "12345678-5",
+    "nombre": "María González Soto",
+    "correo": "maria.gonzalez@example.com",
+    "telefono": "+56 9 1234 5678"
+  }
+},
+{
+  "model": "taller.cliente",
+  "pk": 2,
+  "fields": {
+    "rut": "76543210-3",
+    "nombre": "Transportes Los Andes SpA",
+    "correo": "contacto@losandes.example.com",
+    "telefono": "+56 2 2345 6789"
+  }
+},
+{
+  "model": "taller.cliente",
+  "pk": 3,
+  "fields": {
+    "rut": "15678432-K",
+    "nombre": "Pedro Ramírez Díaz",
+    "correo": "pedro.ramirez@example.com",
+    "telefono": "+56 9 8765 4321"
+  }
+},
+{
+  "model": "taller.categoriaservicio",
+  "pk": 1,
+  "fields": {
+    "nombre": "Mantención Preventiva",
+    "descripcion": "Cambio de aceite, filtros y revisión general.",
+    "activa": true
+  }
+},
+{
+  "model": "taller.categoriaservicio",
+  "pk": 2,
+  "fields": {
+    "nombre": "Frenos",
+    "descripcion": "Revisión y cambio de pastillas, discos y líquido de frenos.",
+    "activa": true
+  }
+},
+{
+  "model": "taller.categoriaservicio",
+  "pk": 3,
+  "fields": {
+    "nombre": "Diagnóstico Electrónico",
+    "descripcion": "Escaneo del computador del vehículo. Servicio suspendido.",
+    "activa": false
+  }
+},
+{
+  "model": "taller.vehiculo",
+  "pk": 1,
+  "fields": {
+    "patente": "BBCL23",
+    "marca": "Toyota",
+    "modelo": "Yaris",
+    "anio": 2018,
+    "propietario": 1
+  }
+},
+{
+  "model": "taller.vehiculo",
+  "pk": 2,
+  "fields": {
+    "patente": "HJKP45",
+    "marca": "Mercedes-Benz",
+    "modelo": "Sprinter",
+    "anio": 2021,
+    "propietario": 2
+  }
+},
+{
+  "model": "taller.vehiculo",
+  "pk": 3,
+  "fields": {
+    "patente": "LRTV67",
+    "marca": "Hyundai",
+    "modelo": "Porter",
+    "anio": 2019,
+    "propietario": 2
+  }
+},
+{
+  "model": "taller.vehiculo",
+  "pk": 4,
+  "fields": {
+    "patente": "FGXZ89",
+    "marca": "Chevrolet",
+    "modelo": "Sail",
+    "anio": 2015,
+    "propietario": 3
+  }
+},
+{
+  "model": "taller.ordentrabajo",
+  "pk": 1,
+  "fields": {
+    "folio": "OT-0001",
+    "vehiculo": 1,
+    "categoria": 1,
+    "diagnostico": "Cliente solicita mantención de los 60.000 km.",
+    "costo_total": "89990.00",
+    "estado": "INGRESADA",
+    "fecha_creacion": "2026-12-15T15:15:18.786Z"
+  }
+},
+{
+  "model": "taller.ordentrabajo",
+  "pk": 2,
+  "fields": {
+    "folio": "OT-0002",
+    "vehiculo": 2,
+    "categoria": 2,
+    "diagnostico": "Pedal de freno con recorrido largo, se revisan pastillas.",
+    "costo_total": "145000.00",
+    "estado": "EN_REPARACION",
+    "fecha_creacion": "2026-12-15T15:15:18.789Z"
+  }
+},
+{
+  "model": "taller.ordentrabajo",
+  "pk": 3,
+  "fields": {
+    "folio": "OT-0003",
+    "vehiculo": 3,
+    "categoria": 1,
+    "diagnostico": "Se cambió aceite, filtro de aire y filtro de combustible.",
+    "costo_total": "120000.00",
+    "estado": "FINALIZADA",
+    "fecha_creacion": "2026-12-15T15:15:18.792Z"
+  }
+},
+{
+  "model": "taller.ordentrabajo",
+  "pk": 4,
+  "fields": {
+    "folio": "OT-0004",
+    "vehiculo": 4,
+    "categoria": 2,
+    "diagnostico": "Ruido metálico al frenar en la rueda delantera.",
+    "costo_total": "75000.00",
+    "estado": "INGRESADA",
+    "fecha_creacion": "2026-12-15T15:15:18.795Z"
+  }
+},
+{
+  "model": "taller.ordentrabajo",
+  "pk": 5,
+  "fields": {
+    "folio": "OT-0005",
+    "vehiculo": 1,
+    "categoria": 2,
+    "diagnostico": "Se reemplazaron pastillas delanteras y se rectificaron discos.",
+    "costo_total": "165500.00",
+    "estado": "FINALIZADA",
+    "fecha_creacion": "2026-12-15T15:15:18.797Z"
+  }
+},
+{
+  "model": "taller.ordentrabajo",
+  "pk": 6,
+  "fields": {
+    "folio": "OT-0006",
+    "vehiculo": 2,
+    "categoria": 1,
+    "diagnostico": "Cambio de correa de accesorios en proceso.",
+    "costo_total": "98000.00",
+    "estado": "EN_REPARACION",
+    "fecha_creacion": "2026-12-15T15:15:18.802Z"
+  }
+}
+]

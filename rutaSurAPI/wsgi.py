@@ -1,0 +1,11 @@
+"""
+Configuración WSGI del proyecto rutaSurAPI.
+"""
+
+import os
+
+from django.core.wsgi import get_wsgi_application
+
+os.environ.setdefault('DJANGO_SETTINGS_MODULE', 'rutaSurAPI.settings')
+
+application = get_wsgi_application()
